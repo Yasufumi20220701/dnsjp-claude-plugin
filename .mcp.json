@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dnsjp": {
+      "type": "http",
+      "url": "https://dnsjp.jp/mcp"
+    }
+  }
+}

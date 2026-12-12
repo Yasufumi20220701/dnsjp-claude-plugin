@@ -1,0 +1,20 @@
+{
+  "name": "dnsjp",
+  "version": "1.0.1",
+  "author": {
+    "name": "井上康文"
+  },
+  "homepage": "https://dnsjp.jp/api.html#remote-mcp",
+  "description": "メール移転後の受信先、SPF・DKIM候補・DMARC、証明書の期限を確認します。有料会員は最大5件のドメインについて直近7日間の変更と警告をまとめられます。",
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://dnsjp.jp/privacy.html#remote-mcp",
+  "displayName": "DNSJP",
+  "documentationUrl": "https://dnsjp.jp/api.html#remote-mcp",
+  "supportUrl": "https://dnsjp.jp/contact.html",
+  "termsOfServiceUrl": "https://dnsjp.jp/terms.html#remote-mcp",
+  "network": {
+    "hosts": [
+      "dnsjp.jp"
+    ]
+  }
+}
